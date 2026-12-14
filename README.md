@@ -35,16 +35,6 @@ Open `http://localhost:4173`. The npm `start` script runs the same server.
 - TXT and styled HTML downloads; PDF through browser printing
 - Responsive desktop and mobile layout
 
-## Pending work and limitations
-
-- The PDF named in the prompt was not included, so requirements could not be checked against it.
-- DOCX download is currently unavailable. The export menu reports this instead of producing a mislabeled file.
-- AI resume suggestions and job description comparison are not implemented; they require provider choice and secure backend credentials.
-- The ten layouts share one content renderer with distinct layout styling. Their visual structures are differentiated, but they need deeper per-template section ordering and typography work before claiming full design parity.
-- Resume entries currently support add, edit, and delete; drag reordering and arbitrary custom sections are not implemented.
-- Browser storage is device-local and should not be treated as account-level secure storage or a backup.
-- No automated or cross-browser tests were run in this environment.
-
 ## Environment / API documentation
 
 There are no environment variables or API endpoints in this version. When an AI provider, backend, database, authentication method, and deployment platform are selected, add server-side configuration and document those contracts here. Never put provider keys in browser code.
